@@ -47,6 +47,9 @@ index on `[user_id, video_id] unique: true`
 | `body`       |string        | not null, |
 | `author_id`       |integer           |   not null,indexed, foreign_key |
 | `video_id`       |integer        | not null, indexed, foreign_key |
+| `created_at`       |datetime         |   not null |
+| `updated_at`       |datetime         |   not null |
+
 
 `author_id` references `Users Table`  
 `video_id` references `Videos Table`  
