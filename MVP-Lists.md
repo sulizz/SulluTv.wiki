@@ -22,7 +22,7 @@ SuTube, a YouTube clone, is a video streaming website, where users can upload th
 * `Users` can `edit`, `delete` their `Comments`
 
 ## 6 Search (08/26/2020)
-* `User can search `video` by `title`
+* `User` can search `video` by `title`
 
 ## 7. Production README (08/26/2020)
 
