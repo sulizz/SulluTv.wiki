@@ -12,3 +12,20 @@
 index on `email, unique: true`   
 index on `username, unique: true`   
 index on `session_token, unique: true`
+
+## Videos Table
+
+| column name | data type	  | details |
+| :------------ |:---------------:| -----:|
+| `id`          | integer         | not null,primary key |
+| `title`       |string           |   not null |
+| `description`       |string        | not null, |
+| `url` | string        |    not null,indexed |
+| `uploder_id`       |integer        |   not null, indexed,foreign key |
+| `created_at`       |datetime         |   not null |
+
+`uploder_id` references `User Table`
+index on `uploader_id, unique: true`   
+
+
+## likes Table
