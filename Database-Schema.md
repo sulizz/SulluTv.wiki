@@ -44,10 +44,11 @@ index on `[user_id, video_id] unique: true`
 | column name | data type	  | details |
 | :------------ |:---------------:| -----:|
 | `id`          | integer         | not null,primary key |
-| `user_id`       |integer           |   not null, foreign_key |
+| `body`       |string        | not null, |
+| `author_id`       |integer           |   not null, foreign_key |
 | `video_id`       |integer        | not null, foreign_key |
 
-`user_id` references `Users Table`  
+`author_id` references `Users Table`  
 `video_id` references `Videos Table`  
-index on `[user_id, video_id] unique: true` 
+index on `[author_id, video_id] unique: true` 
 
