@@ -9,8 +9,7 @@ SuTube, a YouTube clone, is a video streaming website, where users can upload th
 ## 3. Video upload and playback (08/20/20 2 days)
 * When `User` is `logged in`, `User` can `upload Video`. 
 * A `User` can view `videos` uploaded by `other Users`
-* A video will contain `video` , `title`, `description`, `views`, `likes` and `comments`
-* `Views` count is displayed for every `Video`
+* A video will contain `video` , `title`, `description`, `uploaded date`
 
  
 ## 4. Likes/dislikes for videos (08/22/2020 2 days)
