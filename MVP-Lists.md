@@ -13,11 +13,11 @@ SuTube, a YouTube clone, is a video streaming website, where users can upload th
 
  
 ## 4. Likes/dislikes for videos (08/22/2020 2 days)
-* When `User` is `logged in`, `User` can `like` and `dislike` video
+* When `logged in`, `User` can `like` and `dislike` video
 * `Like` count is displayed for every `Videos`
 
 ## 5. Comments (08/24/2020 2 days)
-* When `User` is `Logged in`, `User` can `Comment` on `Videos` 
+* When `Logged in`, `User` can `Comment` on `Videos` 
 * `Users` can `edit`, `delete` their `Comments`
 
 ## 6 Search (08/26/2020 2 days)
