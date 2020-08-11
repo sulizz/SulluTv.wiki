@@ -87,7 +87,7 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect username/password combination"]
     
   },
   session: {
