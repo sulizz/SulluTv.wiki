@@ -13,17 +13,17 @@ SuTube, a YouTube clone, is a video streaming website, where users can upload th
 * `Views` count is displayed for every `Video`
 
  
-##4. Likes/dislikes for videos (08/22/2020)
+## 4. Likes/dislikes for videos (08/22/2020)
 * When `User` is `logged in`, `User` can `like` and `dislike` video
 * `Like` count is displayed for every `Videos`
 
-##5. Comments (08/24/2020)
+## 5. Comments (08/24/2020)
 * When `User` is `Logged in`, `User` can `Comment` on `Videos` 
 * `Users` can `edit`, `delete` their `Comments`
 
-##6 Search (08/26/2020)
+## 6 Search (08/26/2020)
 * `User can search `video` by `title`
 
-## Production README (08/26/2020)
+## 7. Production README (08/26/2020)
 
 
