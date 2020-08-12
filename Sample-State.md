@@ -6,16 +6,19 @@
           id: 1,
           username: "basicUser",
           email: 'basicUser@gmail.com',
+          profile_pic: 'img1.png'
         },
       2: {
           id: 2,
           username: "crazySuTuber",
           email: 'crazySuTuber@gmail.com',
+          profile_pic: 'img2.png'
       },
       3: {
           id: 3,
           username: "amIeven",
           email: 'amIeven@gmail.com',
+          profile_pic: 'img3.png'
       }
     },
     videos: {
