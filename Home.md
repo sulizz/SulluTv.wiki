@@ -1,5 +1,5 @@
 Welcome to SuTube, a YouTube clone.
 
-[DataBase Schema](https://github.com/sulizz/SulluTv/wiki/Database-Schema)  
-[MVP List](https://github.com/sulizz/SulluTv/wiki/MVP-Lists)  
-[Sample State](https://github.com/sulizz/SulluTv/wiki/Sample-State)  
+- [DataBase Schema](https://github.com/sulizz/SulluTv/wiki/Database-Schema)  
+- [MVP List](https://github.com/sulizz/SulluTv/wiki/MVP-Lists)  
+- [Sample State](https://github.com/sulizz/SulluTv/wiki/Sample-State)  
