@@ -1,4 +1,4 @@
-Welcome to the SuTube wiki!
+SuTube, a YouTube clone, is a video streaming website, where users can upload their own videos. Users can also view, comment, and like videos that are uploaded by other users.
 
 
 [DataBase Schema](https://github.com/sulizz/SulluTv/wiki/Database-Schema)  
