@@ -6,22 +6,16 @@
           id: 1,
           username: "basicUser",
           email: 'basicUser@gmail.com',
-          created_at: 08/11/2020,
-          updated_at: 08/11/2020
         },
       2: {
           id: 2,
           username: "crazySuTuber",
           email: 'crazySuTuber@gmail.com',
-          created_at: 08/11/2020,
-          updated_at: 08/11/2020
       },
       3: {
           id: 3,
           username: "amIeven",
           email: 'amIeven@gmail.com',
-          created_at: 08/11/2020,
-          updated_at: 08/11/2020
       }
     },
     videos: {
@@ -57,16 +51,12 @@
             body: "sick video bro",
             author_id: 1,
             video_id: 2,
-            created_at: 08/11/2020,
-            created_at: 08/11/2020,
         },
         2: {
             id: 2,
             body: "flashback for dayzz",
             author_id: 3,
             video_id: 3,
-            created_at: 08/11/2020,
-            created_at: 08/11/2020,
         }
     },
     likes: {
