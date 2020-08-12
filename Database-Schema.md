@@ -11,8 +11,10 @@
 | `updated_at`       |datetime         |   not null |
 
 index on `email, unique: true`   
-index on `username, unique: true`   
+index on `username, unique: true` 
+index on `profile_pic_url`  
 index on `session_token, unique: true`
+
 
 ## `Videos Table`
 
