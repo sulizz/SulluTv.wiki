@@ -1,4 +1,6 @@
 Welcome to the SuTube wiki!
 
 
-http://github.com - automatic!
+[DataBase Schema](https://github.com/sulizz/SulluTv/wiki/Database-Schema)  
+[MVP List](https://github.com/sulizz/SulluTv/wiki/MVP-Lists)  
+[Sample State](https://github.com/sulizz/SulluTv/wiki/Sample-State)  
