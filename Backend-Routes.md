@@ -25,4 +25,4 @@
 ## Likes 
 
   * `POST /api/videos/:video_id/likes` - like a specific video
-  * `DELETE /api/videos/:video_id/likes - Dislike a specific video
+  * `DELETE /api/videos/:video_id/likes` - Dislike a specific video
