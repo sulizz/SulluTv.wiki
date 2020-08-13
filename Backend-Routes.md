@@ -7,7 +7,7 @@
 
 ## Session
    * `POST /api/session` - Log in user
-   * `POST /api/session` - log out user
+   * `DELETE /api/session` - log out user
 
 ## Videos
    * `GET /api/videos`  - return all videos
@@ -17,10 +17,9 @@
    * `DELETE /api/videos/:id` - Delete a specific video
 
 ## Comments
-  * `GET /api/videos/:video_id/comments` -returns comments from a specific video
   * `POST /api/videos/:video_id/comments` - Comment on a specific video
-  * `PATCH /api/videos/:video_id/comments/:id` - Edit comment on a specific video
-  * `DELETE /api/videos/:video_id/comments/:id` - Delete comment on a specific video
+  * `PATCH /api/comments/:id` - Edit comment on a specific video
+  * `DELETE /api/comments/:id` - Delete comment on a specific video
 
 ## Likes 
 
